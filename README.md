@@ -58,13 +58,7 @@ So far Carol has been tested in simulated rooms and desktop Chrome, not yet arou
 
 ## How a song becomes a key
 
-```mermaid
-flowchart LR
-  M["📷 Your memory"] -->|AES-256-GCM| C["🔒 Sealed capsule"]
-  C --> A["🔔 Nani"] & B["🔔 Asha"] & K["🔔 Kabir"] & D["🔔 Dev"]
-  A & B & K -->|any 3 sing| O["💌 Memory opens"]
-  A & B & K & D -->|all 4 sing| E["✨ Encore opens"]
-```
+<p align="center"><img src="docs/how-it-works.png" alt="The memory is sealed and each of four friends gets a bell. Any three singing open the memory. All four singing open the encore." width="820"></p>
 
 Every bell sings **at the same moment**, and each phone picks the others out of the chord by ear.
 
